@@ -5,6 +5,7 @@ import (
 	"io/fs"
 )
 
+//go:fix inline
 func As[T error](err error) (T, bool) {
 	return errors.AsType[T](err)
 }
